@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -18,7 +19,7 @@
         <a href="#field">현장 대회</a>
         <a href="#coding">코딩 공부</a>
         <a href="#tips">마지막 조언</a>
-        <a href="#ask-ai">AI에게 질문하기</a>
+        <a href="#faq">자주 묻는 질문</a>
       </div>
     </nav>
     <div class="hero-content" id="top">
@@ -44,7 +45,7 @@
       <a href="#ai">AI와 자료 조사</a>
       <a href="#tools">교구 활용과 시행착오</a>
       <a href="#tips">시간 분배와 마지막 조언</a>
-      <a href="#ask-ai">AI에게 질문하기</a>
+      <a href="#faq">자주 묻는 질문</a>
       <button id="themeButton" class="theme-button">화면 밝기 바꾸기</button>
     </aside>
 
@@ -148,38 +149,61 @@
         </div>
       </section>
 
-      <section id="ask-ai" class="ask-section">
-        <p class="section-kicker">ASK AI</p>
-        <h2>해커톤에 대해 더 궁금한 점이 있나요?</h2>
-        <p class="ask-intro">자주 묻는 질문은 바로 확인하고, 더 궁금한 내용은 직접 질문해 보세요. AI 답변은 이 글의 참가 경험을 바탕으로 작성되며, 실제 대회 운영 정보와 다를 수 있습니다.</p>
+      <section id="faq" class="faq-section">
+        <p class="section-kicker">FAQ</p>
+        <h2>자주 묻는 질문</h2>
+        <p class="faq-intro">해커톤 챌린지를 준비하면서 궁금할 만한 질문들을 정리했습니다. 질문을 누르면 답변을 확인할 수 있습니다.</p>
 
         <div class="faq-list" aria-label="자주 묻는 질문">
-          <button class="faq-button" type="button" data-faq="준비할 때 가장 먼저 공부하면 좋은 것은 무엇인가요?">준비할 때 가장 먼저 공부하면 좋은 것은?</button>
-          <button class="faq-button" type="button" data-faq="코딩 실력이 부족해도 참가할 수 있나요?">코딩 실력이 부족해도 참가할 수 있나요?</button>
-          <button class="faq-button" type="button" data-faq="프로젝트 주제는 어떻게 정하는 것이 좋나요?">프로젝트 주제는 어떻게 정하는 것이 좋나요?</button>
-          <button class="faq-button" type="button" data-faq="작품이 완성되지 않았을 때는 어떻게 해야 하나요?">작품이 완성되지 않았을 때는?</button>
-          <button class="faq-button" type="button" data-faq="발표와 질의응답은 어떻게 준비하면 좋나요?">발표와 질의응답은 어떻게 준비하면 좋나요?</button>
-        </div>
+          <div class="faq-item">
+            <button class="faq-button" type="button" aria-expanded="false">
+              준비할 때 가장 먼저 공부하면 좋은 것은?
+              <span class="faq-arrow">＋</span>
+            </button>
+            <div class="faq-answer" hidden>
+              먼저 블록 코딩으로 처음 보는 기능도 찾아서 사용할 수 있을 정도로 연습해 보세요. 그다음 Python 같은 텍스트 언어로 기본적인 문제 해결을 연습하고, 대회에서 사용할 교구의 사용법도 미리 익히면 좋겠습니다. 글쓴이는 엔트리·스크래치와 백준·정올을 활용했습니다.
+            </div>
+          </div>
 
-        <div class="chat-panel">
-          <div class="chat-heading">
-            <div>
-              <strong>직접 질문하기</strong>
-              <span>해커톤 준비, 코딩, AI 활용 등</span>
-            </div>
-            <span class="chat-status"><i></i> AI 도우미</span>
-          </div>
-          <div id="chatMessages" class="chat-messages" aria-live="polite">
-            <div class="chat-message assistant-message">
-              안녕하세요! 이 글에 담긴 참가 경험을 바탕으로 해커톤 준비에 관한 질문에 답변해 드릴게요. 궁금한 점을 편하게 입력해 주세요.
+          <div class="faq-item">
+            <button class="faq-button" type="button" aria-expanded="false">
+              코딩 실력이 부족해도 참가할 수 있나요?
+              <span class="faq-arrow">＋</span>
+            </button>
+            <div class="faq-answer" hidden>
+              참가 전부터 모든 것을 완벽하게 알 필요는 없습니다. 다만 블록 코딩은 여러 기능을 조합해 작품을 만들 수 있는 정도, 텍스트 코딩은 AI가 작성한 코드를 읽고 필요한 부분을 수정할 수 있는 정도를 목표로 준비하면 좋겠습니다. 직접 만들어 보고 다른 사람의 코드를 살펴보는 연습도 도움이 됩니다.
             </div>
           </div>
-          <form id="askForm" class="ask-form">
-            <label class="sr-only" for="questionInput">질문 입력</label>
-            <textarea id="questionInput" rows="2" maxlength="1000" placeholder="예: 예선에서 실패한 미션이 있으면 어떻게 해야 하나요?" required></textarea>
-            <button id="askButton" type="submit">질문 보내기 <span>→</span></button>
-          </form>
-          <p class="ask-note">AI 답변은 참고용입니다. 실제 대회 일정·규정·평가 기준은 주최 측의 최신 안내를 확인하세요.</p>
+
+          <div class="faq-item">
+            <button class="faq-button" type="button" aria-expanded="false">
+              프로젝트 주제는 어떻게 정하는 것이 좋나요?
+              <span class="faq-arrow">＋</span>
+            </button>
+            <div class="faq-answer" hidden>
+              처음부터 너무 거창한 주제를 잡기보다는 제한된 시간과 교구로 실제 구현할 수 있는 주제를 고르는 편이 좋습니다. 환경 오염처럼 해결할 문제가 분명한 주제를 정하고, 사용할 교구의 기능과 연결해 보세요. 시간이 남으면 추가 기능을 만드는 방식도 괜찮습니다.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-button" type="button" aria-expanded="false">
+              작품이 완성되지 않았을 때는 어떻게 해야 하나요?
+              <span class="faq-arrow">＋</span>
+            </button>
+            <div class="faq-answer" hidden>
+              실패한 부분을 무조건 감추기보다는 무엇을 시도했고 어떤 문제가 생겼는지, 원인이 무엇이라고 생각하는지, 어떻게 개선할 수 있는지를 정리해 보세요. 실제로 작동하는 기능과 대체 시연 기능은 구분해서 설명하는 것이 좋습니다. 글쓴이 팀도 예선에서 실패한 미션의 시도 과정과 이유를 영상에 담았습니다.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-button" type="button" aria-expanded="false">
+              발표와 질의응답은 어떻게 준비하면 좋나요?
+              <span class="faq-arrow">＋</span>
+            </button>
+            <div class="faq-answer" hidden>
+              작품의 기능만 나열하지 말고 어떤 문제를 발견했고, 왜 이 방법을 선택했으며, 실제로 어떻게 작동하는지 순서대로 설명해 보세요. 예상 질문을 뽑아 팀원끼리 서로 질문하는 연습도 좋습니다. 글쓴이는 다른 팀의 자신감 있는 발표를 보며 발표 태도도 중요하다고 느꼈습니다.
+            </div>
+          </div>
         </div>
       </section>
 
